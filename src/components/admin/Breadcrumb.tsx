@@ -5,11 +5,6 @@ const SEGMENT_LABELS: Record<string, string> = {
   admin: 'Admin',
   dashboard: 'Overview',
   users: 'Users',
-  posts: 'Posts',
-  create: 'Create',
-  edit: 'Edit',
-  comments: 'Comments',
-  'comment-generator': 'Comment Generator',
   homepage: 'Homepage',
   about: 'About',
   gallery: 'Gallery',
@@ -18,7 +13,6 @@ const SEGMENT_LABELS: Record<string, string> = {
   contract: 'Contract',
   'private-delights-profile': 'Private Delights Profile',
   profile: 'Profile',
-  settings: 'Settings',
 };
 
 const formatSegment = (segment: string): string => {

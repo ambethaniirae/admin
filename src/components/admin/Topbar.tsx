@@ -7,13 +7,6 @@ const ROUTE_TITLES: Array<{ match: RegExp; title: string }> = [
   { match: /^\/admin\/dashboard$/, title: 'Dashboard Overview' },
   { match: /^\/admin\/users\/[^/]+$/, title: 'User Details' },
   { match: /^\/admin\/users$/, title: 'Users Management' },
-  { match: /^\/admin\/posts\/create$/, title: 'Create Post' },
-  { match: /^\/admin\/posts\/[^/]+\/edit$/, title: 'Edit Post' },
-  { match: /^\/admin\/posts\/[^/]+$/, title: 'Post Details' },
-  { match: /^\/admin\/posts$/, title: 'Posts Management' },
-  { match: /^\/admin\/comments\/[^/]+$/, title: 'Comment Details' },
-  { match: /^\/admin\/comments$/, title: 'Comments Moderation' },
-  { match: /^\/admin\/comment-generator$/, title: 'Comment Generator' },
   { match: /^\/admin\/homepage$/, title: 'Homepage CMS' },
   { match: /^\/admin\/about$/, title: 'About Module' },
   { match: /^\/admin\/gallery$/, title: 'Gallery Module' },
@@ -22,7 +15,6 @@ const ROUTE_TITLES: Array<{ match: RegExp; title: string }> = [
   { match: /^\/admin\/contract$/, title: 'Contract Module' },
   { match: /^\/admin\/private-delights-profile$/, title: 'Private Delights Profile' },
   { match: /^\/admin\/profile$/, title: 'Admin Profile' },
-  { match: /^\/admin\/settings$/, title: 'Dashboard Settings' },
 ];
 
 interface TopbarProps {

@@ -2,11 +2,7 @@ import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard,
   Users,
-  FileText,
-  MessageSquare,
-  Sparkles,
   UserCircle,
-  Settings,
   Info,
   Image,
   DollarSign,
@@ -40,13 +36,7 @@ const NAV_GROUPS: NavGroup[] = [
     heading: 'Management',
     items: [
       { label: 'Users', to: '/admin/users', icon: Users },
-      { label: 'Posts', to: '/admin/posts', icon: FileText },
-      { label: 'Comments', to: '/admin/comments', icon: MessageSquare },
     ],
-  },
-  {
-    heading: 'Content Management',
-    items: [{ label: 'Comment Generator', to: '/admin/comment-generator', icon: Sparkles }],
   },
   {
     heading: 'Site Modules',
@@ -64,7 +54,6 @@ const NAV_GROUPS: NavGroup[] = [
     heading: 'Account',
     items: [
       { label: 'Profile', to: '/admin/profile', icon: UserCircle },
-      { label: 'Settings', to: '/admin/settings', icon: Settings },
     ],
   },
 ];
